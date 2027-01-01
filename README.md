@@ -23,6 +23,7 @@ If the versions differ, update the satellites first and then the router, through
 | Fix my own MR70/MS70 mesh, step by step | [docs/troubleshooting-playbook.md](docs/troubleshooting-playbook.md) |
 | See a real session from symptoms to fix | [docs/case-study-2026-11.md](docs/case-study-2026-11.md) |
 | Understand the firmware behavior, with evidence | [docs/findings.md](docs/findings.md) |
+| See what Netgear's support pages said, and when | [docs/netgear-support-log.md](docs/netgear-support-log.md) |
 | See what's planned (custom firmware, VPN, Pi-hole) and in what order | [docs/roadmap.md](docs/roadmap.md) and the pinned roadmap issue (#26) |
 | Back up, install or roll back firmware | [docs/firmware-playbook.md](docs/firmware-playbook.md) |
 | Contribute (branches, conventional commits, PRs) | [CONTRIBUTING.md](CONTRIBUTING.md) |

@@ -23,6 +23,7 @@ Troubleshooting a Netgear Nighthawk AX3000 mesh (**MR70** router + **MS70** sate
 | `docs/findings.md` | yes | Evidence-backed analysis; **update it when you learn something** |
 | `docs/troubleshooting-playbook.md` | yes | Step-by-step procedure for owners (firmware parity first) |
 | `docs/case-study-2026-11.md` | yes | One real session, step by step, no device identifiers |
+| `docs/netgear-support-log.md` | yes | Dated record of Netgear's support pages: latest vs installed firmware, advisories, Sync/LED/Reset instructions. **Check it before fetching those pages, and add a row after each check** |
 | `docs/roadmap.md` | yes | End goal, milestones M0–M6 with issue order, dependency graph, research log |
 | `docs/firmware-playbook.md` | yes | Back up → build → verify → install → roll back (sections filled by #15, #17–#20) |
 | `CONTRIBUTING.md`, `.github/pull_request_template.md` | yes | Branch/commit/PR workflow and PR checklist |
